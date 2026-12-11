@@ -4,7 +4,7 @@ storm::webdav::storage_areas_source_directory:
 storm::webdav::hostnames: ["%{facts.fqdn}"]
 storm::webdav::http_port: 8085
 storm::webdav::https_port: 8443
-storm::webdav::trust_anchors_refresh_interval: 86400
+storm::webdav::trust_anchors_refresh_interval: 3600
 storm::webdav::max_concurrent_connections: 300
 storm::webdav::max_queue_size: 900
 storm::webdav::connector_max_idle_time: 30000
