@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## 4.8.0 (2026-12-18)
+
+### Added
+
+- Add `storm::webdav::scitags_enrichment_mode` parameter to WebDAV to select how to encode the SciTags enrichment information (requires flowd-go v3.0.0)
+
+### Changed
+
+- Change default trust anchors refresh interval to 1 hour
+
 ## 4.7.0 (2025-12-09)
 
 ### Changed
