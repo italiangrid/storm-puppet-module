@@ -24,7 +24,7 @@ class storm::webdav::install (
       }
       'flowd-go': {
         package { 'flowd-go':
-          ensure  => '>=2.4.0',
+          ensure  => '>=3.0.0',
           require => Yumrepo['scitags-repo'],
         }
       }

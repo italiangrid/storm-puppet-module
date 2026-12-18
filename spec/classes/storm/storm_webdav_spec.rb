@@ -421,6 +421,32 @@ describe 'storm::webdav', type: 'class' do
           )
         end
       end
+
+      context 'Test flowd-go configuration with an enrichment mode' do
+        let(:params) do
+          {
+            'scitags_enabled' => true,
+            'scitags_daemon' => 'flowd-go',
+            'scitags_enrichment_mode' => 'usage',
+          }
+        end
+
+        it 'check flowd configuration contains the enrichment mode' do
+          flowd_cfg_file = '/etc/flowd-go/conf.yaml'
+          is_expected.to contain_file(flowd_cfg_file).with(
+            ensure: 'file',
+          )
+          is_expected.to contain_file(flowd_cfg_file).with(
+            content: %r{enrich: true},
+          )
+          is_expected.to contain_file(flowd_cfg_file).with(
+            content: %r{enrichmentMode: "usage"},
+          )
+          is_expected.to contain_file(flowd_cfg_file).with(
+            content: %r{strategy: "transition"},
+          )
+        end
+      end
     end
   end
 end

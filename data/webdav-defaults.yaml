@@ -46,4 +46,5 @@ storm::webdav::voms_cache_entry_lifetime_sec: 300
 storm::webdav::scitags_enabled: false
 storm::webdav::scitags_daemon: 'flowd'
 storm::webdav::scitags_collector:
+storm::webdav::scitags_enrichment_mode:
 storm::webdav::nginx_enabled: false

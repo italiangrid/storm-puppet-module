@@ -1312,6 +1312,7 @@ The following parameters are available in the `storm::webdav` class:
 * [`scitags_enabled`](#-storm--webdav--scitags_enabled)
 * [`scitags_daemon`](#-storm--webdav--scitags_daemon)
 * [`scitags_collector`](#-storm--webdav--scitags_collector)
+* [`scitags_enrichment_mode`](#-storm--webdav--scitags_enrichment_mode)
 * [`nginx_enabled`](#-storm--webdav--nginx_enabled)
 
 ##### <a name="-storm--webdav--storage_areas"></a>`storage_areas`
@@ -1595,6 +1596,12 @@ The daemon to use for SciTags (e.g. 'flowd' or 'flowd-go'). Optional.
 Data type: `Optional[String]`
 
 Remote address of SciTags collector. Optional.
+
+##### <a name="-storm--webdav--scitags_enrichment_mode"></a>`scitags_enrichment_mode`
+
+Data type: `Optional[String]`
+
+How to encode the SciTags enrichment information (e.g. 'usage'). Supported only by 'flowd-go'. Optional.
 
 ##### <a name="-storm--webdav--nginx_enabled"></a>`nginx_enabled`
 

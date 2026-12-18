@@ -10,4 +10,12 @@ backends:
         sendToCollector: true,
         collectorAddress: "<%=scope.lookupvar('storm::webdav::scitags_collector')%>",
 <% end -%>
+<% if scope.lookupvar('storm::webdav::scitags_enrichment_mode') -%>
+        enrich: true,
+        enrichmentMode: "<%=scope.lookupvar('storm::webdav::scitags_enrichment_mode')%>",
+<% end -%>
     }
+<% if scope.lookupvar('storm::webdav::scitags_enrichment_mode') -%>
+enricher:
+    strategy: "transition"
+<% end -%>

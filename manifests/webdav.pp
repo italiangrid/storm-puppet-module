@@ -153,6 +153,9 @@
 # @param scitags_collector
 #   Remote address of SciTags collector. Optional.
 #
+# @param scitags_enrichment_mode
+#   How to encode the SciTags enrichment information (e.g. 'usage'). Supported only by 'flowd-go'. Optional.
+#
 # @param nginx_enabled
 #   Enable nginx support
 #
@@ -212,6 +215,7 @@ class storm::webdav (
   Boolean $scitags_enabled,
   String $scitags_daemon,
   Optional[String] $scitags_collector,
+  Optional[String] $scitags_enrichment_mode,
 
   Boolean $nginx_enabled,
 
