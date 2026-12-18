@@ -861,6 +861,22 @@ class { &#39;storm::webdav&#39;:
   
     <li>
       
+        <span class='name'>scitags_enrichment_mode</span>
+      
+      
+        <span class='type'>(<tt>Optional[String]</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'>
+<p>How to encode the SciTags enrichment information (e.g. &#39;usage&#39;). Supported only by &#39;flowd-go&#39;. Optional.</p>
+</div>
+      
+    </li>
+  
+    <li>
+      
         <span class='name'>nginx_enabled</span>
       
       
@@ -886,9 +902,6 @@ class { &#39;storm::webdav&#39;:
         <pre class="lines">
 
 
-159
-160
-161
 162
 163
 164
@@ -953,10 +966,14 @@ class { &#39;storm::webdav&#39;:
 223
 224
 225
-226</pre>
+226
+227
+228
+229
+230</pre>
       </td>
       <td>
-        <pre class="code"><span class="info file"># File 'manifests/webdav.pp', line 159</span>
+        <pre class="code"><span class="info file"># File 'manifests/webdav.pp', line 162</span>
 
 class storm::webdav (
 
@@ -1014,6 +1031,7 @@ class storm::webdav (
   Boolean $scitags_enabled,
   String $scitags_daemon,
   Optional[String] $scitags_collector,
+  Optional[String] $scitags_enrichment_mode,
 
   Boolean $nginx_enabled,
 
